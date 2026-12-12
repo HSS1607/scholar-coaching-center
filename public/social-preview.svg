@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#102b56"/>
+  <circle cx="1040" cy="100" r="180" fill="#1b4076"/>
+  <circle cx="1110" cy="540" r="180" fill="#234d85"/>
+  <rect x="84" y="78" width="72" height="72" rx="22" fill="#ff785d"/>
+  <text x="120" y="126" font-family="Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#fff">SC</text>
+  <text x="184" y="112" font-family="Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="3" fill="#fff">SCHOLAR</text>
+  <text x="184" y="142" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#bdeaf5">COACHING CENTER</text>
+  <text x="84" y="300" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#fff">Learn boldly.</text>
+  <text x="84" y="394" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#ffd166">Grow with confidence.</text>
+  <text x="88" y="470" font-family="Arial,sans-serif" font-size="26" fill="#e0eaf8">School Tuition · Science &amp; Maths · Vedic Mathematics</text>
+  <rect x="88" y="520" width="245" height="58" rx="29" fill="#ff785d"/>
+  <text x="210" y="557" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">Explore courses</text>
+</svg>
